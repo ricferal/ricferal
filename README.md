@@ -78,7 +78,6 @@ Atualmente, sigo aprimorando minhas competências em desenvolvimento de software
 - Banco de Dados PostgreSQL e Oracle
 - Inteligência Artificial e Large Language Models
 - Arquitetura de Software
-- Engenharia de Software aplicada a concursos públicos
 
 ---
 
